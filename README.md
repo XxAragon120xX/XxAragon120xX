@@ -19,9 +19,9 @@ I am a chemistry student and I am passionate about computational chemistry and b
 ### Lab Vibes 🎧
 
 <div align="center">
-  
-[![Spotify](https://novatorem.bgstatic.vercel.app/api/spotify)](https://open.spotify.com/user/31x3tztmcuvckohx4wlmd2zcy6ii?si=75998825e0184da5)
-
+  <a href="https://open.spotify.com/user/31x3tztmcuvckohx4wlmd2zcy6ii">
+    <img src="https://img.shields.io/badge/Spotify-Lab%20Vibes-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" />
+  </a>
 </div>
 
 <hr>
